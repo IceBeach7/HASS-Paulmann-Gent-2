@@ -18,7 +18,6 @@ blueprint:
         device:
           integration: zha
           manufacturer: "Paulmann Licht GmbH"
-          model: "501.40"
 
     # Definition of the actions
     s1_section:
